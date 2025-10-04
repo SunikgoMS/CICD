@@ -1,7 +1,7 @@
 #!/bin/bash
 
-TELEGRAM_BOT_TOKEN="7503043460:AAFsQT4FwoNF8gHXF5s7jeLS2oBj4tbJ4xA"
-TELEGRAM_CHAT_ID="5553551054"
+TELEGRAM_BOT_TOKEN="________________________________"
+TELEGRAM_CHAT_ID="________"
 
 if [ -z "${TELEGRAM_BOT_TOKEN}" ] || [ -z "${TELEGRAM_CHAT_ID}" ]; then
   echo "Ошибка: Переменные TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID не установлены."
